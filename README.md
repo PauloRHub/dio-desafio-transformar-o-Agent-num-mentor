@@ -18,7 +18,8 @@ Passo a passo curto: abrir o terminal dentro da pasta do projeto e rodar hermes.
 
 ## Melhoria Escolhida
     
-Explicar qual evolução você aplicou (ex: padronizar a saída da análise com Impacto, Probabilidade e Severidade, ou criar uma skill extra de testes/trilha).
+Criei a skill especializada vulnerability-analysis (SKILL.MD), integrada ao roteamento do AGENTS.md, à postura pedagógica do persona.md e a uma nova base de conhecimento em fundamentos defensivos (knowledge/security-basics.md).
+Na prática, estruturei um fluxo obrigatório de 7 etapas e padronizei a saída das análises para que o agente não entregue respostas imediatas: antes de propor correções, ele coleta o contexto do cenário, explica o conceito (tríade CIA e CWE/CVE), classifica o risco detalhando Impacto, Probabilidade e Severidade, demonstra a investigação defensiva e recomenda a validação prática apenas em ambientes de laboratório isolados (como containers em 127.0.0.1 ou VMs).
   
 ## Evidências dos Testes
 Colocar os prints da pasta images/ mostrando:
