@@ -14,3 +14,5 @@ def consultar_pedido(codigo_rastreio, cpf):
         return f"Pedido encontrado: {pedido}"
     else:
         return "Pedido não localizado."
+
+        import sqlite3
