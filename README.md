@@ -12,7 +12,9 @@ Listar os caminhos exatos:
 - AGENTS.md: Registro da skill vulnerability-analysis na tabela principal de roteamento.
     
 ## Como Rodar no Harness (Hermes) 
-Passo a passo curto: abrir o terminal dentro da pasta do projeto e rodar hermes.
+Acessa o projeto no Github da DIO, procurar o link para achar o comando de instalação Hermes em Windows, além disso pegar e baixar o projeto do DIO Agent.
+Depois acessar essa pasta(file) no VS code e abrir o terminal e usar o comando de instalação, depois responder algumas perguntas sobre a configuração.
+Por fim depois de instalado, é só ir no Terminal e digitar ```hermes```
 
 ## Melhoria Escolhida
     
@@ -29,5 +31,5 @@ Na prática, estruturei um fluxo obrigatório de 7 etapas e padronizei a saída 
 
 ![Arquitetura de Laboratório Isolado para Estudos de AppSec e CVEs](<images/Recomendação de Laboratório Controlado VM & Docker.png>)
 
-
+![Diagnóstico de SQL Injection](<images/Diagnóstico de SQL Injection e Classificação de Risco.png>)
 
