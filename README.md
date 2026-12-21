@@ -20,11 +20,14 @@ Criei a skill especializada vulnerability-analysis (SKILL.MD), integrada ao rote
 Na prática, estruturei um fluxo obrigatório de 7 etapas e padronizei a saída das análises para que o agente não entregue respostas imediatas: antes de propor correções, ele coleta o contexto do cenário, explica o conceito (tríade CIA e CWE/CVE), classifica o risco detalhando Impacto, Probabilidade e Severidade, demonstra a investigação defensiva e recomenda a validação prática apenas em ambientes de laboratório isolados (como containers em 127.0.0.1 ou VMs).
   
 ## Evidências dos Testes
+
 ![Teste](<images/teste com servidor ubuntu exposto.png>)
-  
   
 ![Análise do app.py vulneravél](<images/app.py vulneravél>)
 
 ![Análise corrigida do app.py](<images/Imagem da correção feita pelo hermes na vulnerabilidade SQL injection.png>)
 
-[Arquitetura de Laboratório Isolado para Estudos de AppSec e CVEs](<
+![Arquitetura de Laboratório Isolado para Estudos de AppSec e CVEs](<images/Recomendação de Laboratório Controlado VM & Docker.png>)
+
+
+
