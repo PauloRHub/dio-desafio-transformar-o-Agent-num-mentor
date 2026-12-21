@@ -27,4 +27,4 @@ Na prática, estruturei um fluxo obrigatório de 7 etapas e padronizei a saída 
 
 ![Análise corrigida do app.py](<images/Imagem da correção feita pelo hermes na vulnerabilidade SQL injection.png>)
 
-O agente fazendo perguntas de contexto antes de sugerir comandos.
+[Arquitetura de Laboratório Isolado para Estudos de AppSec e CVEs](<
