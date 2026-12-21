@@ -23,6 +23,8 @@ Na prática, estruturei um fluxo obrigatório de 7 etapas e padronizei a saída 
 ![Teste](<images/teste com servidor ubuntu exposto.png>)
   
   
-A análise do app.py (SQL Injection e correção parametrizada);
+![Análise do app.py](<images/app.py vulneravél>)
+
+![Análise corrigida do app.py](<
 
 O agente fazendo perguntas de contexto antes de sugerir comandos.
