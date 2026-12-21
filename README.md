@@ -5,7 +5,7 @@ O agente foi especializado para atuar como um mentor de AppSec e Cibersegurança
 ## Arquivos Criados e Alterados 
 Listar os caminhos exatos:
 
-- vulnerability-analysis/SKILL.md: Roteiro em 7 etapas que guia a análise de vulnerabilidades (triagem, conceito/CVE, impacto, probabilidade, severidade, mitigação e recomendação de laboratório isolado), sem entregar respostas prontas.
+- vulnerability-analysis/SKILL.MD: Roteiro em 7 etapas que guia a análise de vulnerabilidades (triagem, conceito/CVE, impacto, probabilidade, severidade, mitigação e recomendação de laboratório isolado), sem entregar respostas prontas.
 - vulnerability-analysis/README.MD: Documentação explicando o objetivo, o fluxo e o escopo ético da skill.
 - agent/knowledge/security-basics.md: Base conceitual com fundamentos de segurança (vulnerabilidade, ameaça, risco, tríade CIA) e boas práticas de isolamento de rede (127.0.0.1 / VMs).
 - agent/persona.md: Atualização da persona para incluir a postura de mentor em Cibersegurança/AppSec.
