@@ -3,8 +3,10 @@ Este projeto consiste na evolução do DIO Agent por meio da criação de uma ha
 O agente foi especializado para atuar como um mentor de AppSec e Cibersegurança defensiva, indo além de apenas apontar falhas ou entregar códigos prontos. Antes de propor qualquer solução, ele investiga o contexto do ambiente, explica o conceito técnico e avalia o risco real considerando impacto, probabilidade e severidade — guiando o estudante a raciocinar como um analista de segurança e a validar correções em ambientes de laboratório isolados e controlados.
  
 ## Arquivos Criados e Alterados 
-Listar os caminhos exatos:   
-  
+Listar os caminhos exatos:
+
+ **`vulnerability-analysis`**
+ 
 skills/vulnerability-analysis/SKILL.md e README.md
   
 agent/knowledge/security-basics.md
